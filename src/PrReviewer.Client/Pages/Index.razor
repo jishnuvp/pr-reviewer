@@ -1,8 +1,5 @@
 @page "/"
-@using PrReviewer.Client.Models
-@using PrReviewer.Client.Services
-@using Microsoft.AspNetCore.Components.Web
-@using Microsoft.AspNetCore.Components.Forms
+@attribute [Authorize]
 @inject IPrReviewService PrReviewService
 
 <PageTitle>PR Reviewer</PageTitle>

@@ -1,11 +1,13 @@
 using BitbucketPrReviewer.Api.Models;
 using BitbucketPrReviewer.Api.Services;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 
 namespace BitbucketPrReviewer.Api.Controllers;
 
 [ApiController]
 [Route("api/review")]
+[Authorize]
 public class ReviewController : ControllerBase
 {
     private readonly ReviewService _reviewService;

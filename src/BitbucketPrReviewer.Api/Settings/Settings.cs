@@ -27,4 +27,10 @@ public sealed class OpenAISettings
     public int MaxPromptChars { get; set; } = 120000;
 }
 
+public sealed class KeycloakSettings
+{
+    public string Authority { get; set; } = string.Empty;
+    public string Audience { get; set; } = "pr-reviewer-api";
+    public bool RequireHttpsMetadata { get; set; } = true;
+}
 
